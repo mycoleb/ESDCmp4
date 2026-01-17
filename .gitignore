@@ -1,0 +1,15 @@
+# Downloaded / generated data
+data/raw/
+data/extracted/
+data/**/downloads/
+data/**/datastore_exports/
+
+# Generated outputs
+*.mp4
+*.log
+*.tmp
+
+# Python
+.venv/
+__pycache__/
+*.pyc
